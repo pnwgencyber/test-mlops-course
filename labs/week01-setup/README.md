@@ -10,10 +10,14 @@ then commit and push this file as part of the `week01-setup` branch / PR.
 
 ```
 $ python --version
-(paste output here)
+Python 3.11.9
 
 $ python hello_env.py
-(paste output here)
+Your environment is alive.
+(table showing Python version, Executable path, Platform — printed successfully)
+
+$ ssh -T git@github.com
+Hi <your-username>! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
 ## Reflection (second PR)
